@@ -1,0 +1,7 @@
+[submodule "Plugins/GraphicSettings"]
+	path = Plugins/GraphicSettings
+	url = https://github.com/CrazyDogJ/GraphicSettings
+
+[submodule "Plugins/SimpleLoadingScreen"]
+	path = Plugins/SimpleLoadingScreen
+	url = https://github.com/CrazyDogJ/SimpleLoadingScreen
